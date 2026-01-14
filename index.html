@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>    
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+<body class="start-page dark-mode">
+    <div class="info-card" id="infoCard">
+        <h2>Upoznajte se sa konceptom igre
+            <span class="arrow">&#9654;</span>
+        </h2>    
+        <div class="info-content">
+            <p>
+                Tic-Tac-Toe je igra za dva igrača koja se igra na tabli 3×3.
+            </p>
+            <p>
+                Svaki igrač može imati najviše tri aktivna poteza u isto vrijeme.
+            </p>
+            <p>
+                Kada igrač odigra četvrti potez, najstariji potez se uklanja sa table.
+            </p>
+        </div>
+    </div>
+    <div class="board-preview" id="boardPreview">
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+        <div class="cell"></div>
+    </div>
+    <div class="start-main">
+        <h1>Tic-Tac-Toe</h1>
+        <a href="game.html" class="start-btn">Započni igru</a>
+    </div>
+    <button id="muteBtn">🔊</button>
+    <audio id="bgMusic" src="zvukovi/zvuk6.mp3" autoplay loop></audio>
+    <script src="script-sound.js"></script>
+    <script src="script-start.js"></script>
+    <script src="script-mode.js"></script>
+</body>
+</html>

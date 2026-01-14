@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+<body class="game-page dark-mode">
+    <div class="game-container">
+        <button id="muteBtn">🔊</button>
+        <button id="pauseBtn">Pauza</button>
+        <div id="boardOverlay" class="hidden"></div>
+        <h1>Tic-Tac-Toe</h1>
+        <div class="round-select">
+            <label for="maxWins">Broj pobjeda za pobjedu igre:</label>
+            <select id="maxWins">
+                <option value="1">1</option>
+                <option value="3" selected>3</option>
+                <option value="5">5</option>
+            </select>
+        </div>
+        <div class="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>           
+        </div>
+        <p id="timer">Vrijeme za potez: 10 s</p>
+        <button id="undoBtn" aria-label="Undo potez">↺</button>
+        <div class="score-container">
+            <div class="turn-status-score">
+                <p id="status">
+                Na potezu je: <span id="currentPlayer">X</span>
+                </p>
+            </div>
+            <div class="score">
+                <h3>Score:</h3>
+                <p>X: <span id="scoreX">0</span></p>
+                <p>O: <span id="scoreY">0</span></p>
+            </div>
+        </div>
+        <div class="reset-container">
+            <button onclick="resetGame()">Resetuj igru</button>
+        </div>              
+    </div>
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <p id="popupMessage"></p>
+            <button id="closePopup">OK</button>
+        </div>
+    </div>
+    <audio id="removeSound" src="zvukovi/zvuk1.wav"></audio>
+    <audio id="undoSound" src="zvukovi/zvuk2.mp3"></audio>
+    <audio id="winSound" src="zvukovi/zvuk3.wav"></audio>
+    <audio id="clickSound" src="zvukovi/zvuk5.mp3"></audio>
+    <audio id="bgMusic" src="zvukovi/zvuk6.mp3" autoplay loop></audio>
+    <script src="script-sound.js"></script>
+    <script src="script-mode.js"></script>
+
+    <script src="script-game.js"></script>
+</body>
+</html>
